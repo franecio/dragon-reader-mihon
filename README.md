@@ -59,6 +59,15 @@ Os callbacks de `MainActivity` são classes nomeadas (`WebClient`, `ChromeClient
 `SettingsClick`, `SaveUrl`, `DefaultUrl`) porque o `d8` do build-tools 34.0.0 falha com
 classes anônimas geradas pelo javac 21.
 
+## Relação com o ecossistema Mihon
+
+Este APK é um cliente leve inspirado na interface do **Mihon** e no padrão de distribuição do
+[**Nox**](https://github.com/ProjectNox-org/nox-app) (fork unificado construído sobre Yomotsu).
+Diferente do Nox — que é nativo em Kotlin, multi-ABI e inclui mangá, anime e novel — o Dragon
+Reader Mihon é um APK universal que abre o leitor Dragon Reader numa WebView. Nomes e marcas
+Mihon, Yomotsu e Nox pertencem aos respectivos projetos; este repositório não é distribuição
+oficial de nenhum deles.
+
 ## Licença
 
 MIT. Veja `LICENSE`.

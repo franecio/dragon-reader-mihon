@@ -17,4 +17,4 @@ git branch -M main
 git push -u -f origin main
 
 gh repo edit "$User/$Repo" --description "APK Android do leitor Dragon Reader estilo Mihon" --add-topic android --add-topic manga-reader --add-topic apk
-gh release create v1.0.0 dist\DragonReader-Mihon.apk --title "v1.0.0" --notes "APK assinado, Android 7.0+ (API 24+). Configure a URL pelo botao de engrenagem dentro do app."
+gh release create v1.0.0 dist\DragonReader-Mihon.apk SHA256SUMS.txt --title "Dragon Reader Mihon 1.0.0" --notes-file RELEASE_NOTES.md
